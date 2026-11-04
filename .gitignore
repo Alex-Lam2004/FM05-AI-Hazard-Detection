@@ -1,0 +1,27 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# YOLO model files
+*.pt
+*.onnx
+*_ncnn_model/
+
+# Camera recordings and detection screenshots
+fall_events/
+test_videos/
+*.mp4
+*.avi
+
+# Secrets and environment settings
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
